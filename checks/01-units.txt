@@ -1,0 +1,4 @@
+python3 -B -m unittest -v test_sensitivity
+Expected exactly (6 − 1) / (5 − 2) = 5/3 mV/N for either representation.
+Dividing the last voltage by the last force gives 6/5 and loses the offset.
+Equal forces must stop the calculation before division.
