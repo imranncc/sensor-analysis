@@ -1,0 +1,5 @@
+python3 -B -m unittest -v test_budget
+At the eight corners the difference is 5000 − 400z − 70a + 20b µV.
+The extremes are 4510 and 5490 µV. Divide both by 3000 for mV/N.
+Dropping the shared term entirely would leave only 90 µV of variation.
+Exact fraction comparisons use zero tolerance.
