@@ -1,0 +1,5 @@
+python3 -B -m unittest -v test_demo
+Shared upper endpoint = 5080/3000 mV/N. Nearest rounding to 1.69
+excludes that value. The printed upper endpoint must be 1.70.
+Separate upper endpoint = 5680/3000, displayed as 1.90 mV/N.
+A lower endpoint of −1/300 must print as −0.01. Compare strings exactly.
