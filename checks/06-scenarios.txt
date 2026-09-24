@@ -1,0 +1,4 @@
+python3 -B -m unittest -v test_scenarios
+Changing fine0 from 12 to 240 mN multiplies its signal by 20.
+Only rig0/fine0 crosses unity, from 1/10 to 2. Five pairs stay fixed.
+The separate two-device case ends exactly at unity for one device.
