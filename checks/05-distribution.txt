@@ -1,0 +1,4 @@
+python3 -B -m unittest -v test_distribution
+Ratios 1 and 10000 have log values 0 and 4. Interpolation gives 1, 2, 3.
+The log of their arithmetic midpoint is greater than 3.
+For 1, 1+10^-25, 10, 10+10^-25 the inclusive counts are exactly 1 and 3.
