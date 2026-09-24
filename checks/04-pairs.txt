@@ -1,0 +1,4 @@
+python3 -B -m unittest -v test_pairs
+5/3 mV/N equals 5/3 µV/mN. At 12 mN, a 2:1 divider leaves 10 µV.
+The floor is 100 µV, so the exact ratio is 1/10 and log10 ratio is −1.
+Eight submitted pairs represent four devices. Six have both required inputs.
