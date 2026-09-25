@@ -1,0 +1,4 @@
+python3 -B -m unittest -v test_influence
+Each omission leaves four pairs on two devices.
+Omit rig0, rig1, rig2 respectively. Centered Sxy/Sxx becomes
+17/17, 16/20, 15/17. Absolute tolerance is 1e−12.
