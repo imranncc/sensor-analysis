@@ -1,0 +1,4 @@
+python3 -B -m unittest -v test_compare
+Run from an empty working directory. Expect two named exclusions, one
+crossing, pooled slope 0.857, two family slopes 0.000 and a rig2 omission
+slope of 0.882. No result files should appear in the working directory.
